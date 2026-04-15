@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+mmsegmentation/.venv/
+
+# Dataset
+dataset_good/
+data2/
+
+# Training outputs
+work_dirs/
+mmsegmentation/work_dirs/
+
+# Logs
+*.log
+*.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Cache
+*.pth
+*.pt
